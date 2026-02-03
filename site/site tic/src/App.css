@@ -1,0 +1,136 @@
+body{
+  background-color: var(--background-color);
+  color:var(--text-color);
+  margin: 0;
+  
+  border: none;
+  box-sizing: border-box;
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.App{
+    width: 100%;
+  height: 100vh;
+}
+
+*{
+    background-color: var(--background-color);
+     transition: background-color 250ms ease-in-out, transform 250ms ease-in-out;
+}
+
+.nav{
+  height: 70vh;
+  border-radius: 20px;
+  align-items: center;
+  width: 18%;
+  padding: 10px;
+  border-color: var(--border-color-grey);
+  border-width: 3px;
+  border-style: solid;
+  overflow: hidden;
+  min-width: 18%;
+  color: var(--text-color);
+  background-color: var(--background-color);
+  margin-left: 1em;
+  margin-top: 3em;
+
+}
+
+.link{
+  color:var(--text-color);
+  font-size: 1.4rem;
+  margin:2px;
+  padding: 2px;
+  border-radius: 4px;
+  border-left-color: hsla(221, 77%, 56%, 0);
+  border-left-width: 3px;
+  border-left-style: solid;
+  text-decoration-line: none;
+  
+}
+.link:hover{
+  background-color: var(--background-highlight);
+  border-left-color: var(--highlight-color-blue);
+  border-left-width: 3px;
+  border-left-style: solid;
+}
+
+.link a{
+  color:var(--text-color);
+  text-decoration-line: none;
+}
+
+.poza-grigore{
+  margin-top: 5px;
+  margin-bottom: 0px;
+}
+
+.home1{
+  background-color: var(--background-highlight);
+  border-left-color: var(--highlight-color-blue);
+  border-left-style: solid;
+  border-left-width: 3px;
+  border-radius: 20px;
+  padding: 10px;
+  color: var(--text-color);
+  margin-right:1em ;
+  margin-top: 3em;
+}
+
+.navbar{
+  display:flex;
+  gap:50px;
+  height: 97dvh;
+
+}
+.nobg{
+    background-color: var(--background-highlight);
+}
+
+.toggle-mare{
+    position: absolute;
+    top: 1em;
+    right: 1em;
+
+}
+.toggle{
+    opacity: 0;
+    position: absolute;
+    z-index: 3;
+    width: 2em;
+}
+
+.toggle + label{
+    display: flex;
+    cursor: pointer;
+    align-items: center;
+    color: var(--text-color);
+
+}
+
+.toggle + label::before{
+    content: "";
+    height: 1em;
+    width: 2em;
+    border-radius: 1em;
+    background-color: var(--highlight-color-blue);
+    margin-right: 0.5em;
+    z-index: 1;
+  transition: background-color 250ms ease-in-out;
+}
+
+.toggle + label::after{
+    content: "";
+    height: 0.8em;
+    width: 0.8em;
+    border-radius: 1em;
+    background-color: var(--toggle-color);
+    position: absolute;
+    z-index: 2;
+    left: 0.2em;
+      transition: background-color 250ms ease-in-out, transform 250ms ease-in-out;
+}
+
+.toggle:checked + label::after{
+    transform: translateX(100%);
+}

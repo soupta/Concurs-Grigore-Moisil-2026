@@ -1,0 +1,20 @@
+
+[data-theme = "dark"]
+{
+  --background-color: hsl(0, 0%, 13%);
+  --background-highlight: hsl(0, 0%, 20%);
+  --highlight-color-blue: hsl(221, 77%, 56%);
+  --toggle-color: hsl(41, 77%, 56%);
+  --text-color: white;
+  --border-color-grey: hsl(0, 0%, 33%);
+}
+
+[data-theme = "light"]
+{
+  --background-color: hsl(0, 0%, 100%);
+  --background-highlight: hsl(0, 0%, 80%);
+  --highlight-color-blue: hsl(41, 77%, 56%);
+  --toggle-color: hsl(221, 77%, 56%);
+  --text-color: black;
+  --border-color-grey: hsl(0, 0%, 66%);
+}

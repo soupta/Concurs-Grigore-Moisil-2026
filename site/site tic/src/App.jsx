@@ -1,0 +1,33 @@
+import './App.css'
+import { useEffect } from 'react'
+import Navbar from './Navbar.jsx'
+import {Routes, Route} from 'react-router'
+import Home from './routes/Home.jsx'
+import Program from './routes/Program.jsx'
+import React, {useState} from "react";
+import Toggle from './Toggle.jsx'
+import useLocalStorage from 'use-local-storage'
+
+function App() {
+
+  const preference = window.matchMedia("(prefers-color-scheme:light)").matches
+  const [isLight, setIsLight] = useLocalStorage(preference);
+
+  
+
+  return(
+    <div className='App' data-theme={isLight ? "light" : "dark"}>
+      <Toggle isChecked={isLight} handleChange={() => setIsLight(!isLight)}/> 
+      <div className='navbar'>
+            <Navbar className='nuTotEcranul'/>
+            <Routes>
+              <Route path='/home' element={<Home />}/>
+              <Route path='/program' element={<Program />}/>
+
+            </Routes>
+      </div>
+    </div>
+  );
+}
+
+export default App;
