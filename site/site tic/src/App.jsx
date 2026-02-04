@@ -16,7 +16,7 @@ function App() {
   
 
   return(
-    <div className='App' data-theme={isLight ? "light" : "dark"}>
+    <div className='App1' data-theme={isLight ? "light" : "dark"}>
       <Toggle isChecked={isLight} handleChange={() => setIsLight(!isLight)}/> 
       <div className='navbar'>
             <Navbar className='nuTotEcranul'/>
