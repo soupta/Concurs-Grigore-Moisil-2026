@@ -1,10 +1,8 @@
 import './App.css'
-import { useEffect } from 'react'
 import Navbar from './Navbar.jsx'
-import {Routes, Route} from 'react-router'
+import { Routes, Route, Navigate } from 'react-router-dom'
 import Home from './routes/Home.jsx'
 import Program from './routes/Program.jsx'
-import React, {useState} from "react";
 import Toggle from './Toggle.jsx'
 import useLocalStorage from 'use-local-storage'
 
@@ -21,6 +19,7 @@ function App() {
       <div className='navbar'>
             <Navbar className='nuTotEcranul'/>
             <Routes>
+              <Route path='/' element={<Navigate to="/home" replace />} />
               <Route path='/home' element={<Home />}/>
               <Route path='/program' element={<Program />}/>
 

@@ -4,9 +4,9 @@ import React from 'react'
 function Program()
 {
     return(
-        <>
-        <h1>test</h1>
-        </>
+        <div className='home1'>
+
+        </div>
     );
 }
 

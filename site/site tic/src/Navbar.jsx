@@ -1,12 +1,13 @@
-import logo from './assets/logo.jpeg'
+import logo from './assets/logo2026.jpg'
 import { Link } from 'react-router-dom'
+
 
 function Navbar()
 {
     return(
         <>
         <div className="nav">
-            <img className='poza-grigore' src={logo} height='35%' width='100%'></img>
+            <img className='poza-grigore' src={logo} height='2%'    width='60%'></img>
             <h1>Concurs Moisil - 2026</h1>
             <div className='links'>
                 
