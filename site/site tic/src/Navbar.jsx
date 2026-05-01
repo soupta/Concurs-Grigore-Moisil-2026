@@ -7,7 +7,7 @@ function Navbar()
     return(
         <>
         <div className="nav">
-            <img className='poza-grigore' src={logo} height='2%'    width='60%'></img>
+            <img className='poza-grigore' src={logo} height='1%'    width='50%'></img>
             <h1>Concurs Moisil - 2026</h1>
             <div className='links'>
                 

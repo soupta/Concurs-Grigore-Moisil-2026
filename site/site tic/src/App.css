@@ -89,6 +89,22 @@ body{
   margin-bottom: 3em;
   margin-left: 24vw;
   min-width: 72vw;
+  font-size:1.1rem;
+  text-align: justify;
+}
+
+.home1 p{
+    background-color: var(--background-highlight);
+
+}
+.home1 strong{
+    background-color: var(--background-highlight);
+
+}
+
+.home1 h1{
+    background-color: var(--background-highlight);
+
 }
 
 .navbar{
@@ -153,6 +169,22 @@ body{
   height: 0.8em;
 }
 .icon:hover{
+  background-color: var(--background-highlight);
+
+}
+ul{
+  background-color: var(--background-highlight);
+}
+li{
+    background-color: var(--background-highlight);
+
+}
+.center{
+  display:flex;
+  justify-content: center;
+  width:100%;
+  height:100%;
+  flex-wrap:wrap;
   background-color: var(--background-highlight);
 
 }

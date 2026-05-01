@@ -2,6 +2,7 @@ import './App.css'
 import Navbar from './Navbar.jsx'
 import { Routes, Route, Navigate } from 'react-router-dom'
 import Home from './routes/Home.jsx'
+import SatuMare from './routes/Sm.jsx'
 import Program from './routes/Program.jsx'
 import Toggle from './Toggle.jsx'
 import useLocalStorage from 'use-local-storage'
@@ -22,6 +23,7 @@ function App() {
               <Route path='/' element={<Navigate to="/home" replace />} />
               <Route path='/home' element={<Home />}/>
               <Route path='/program' element={<Program />}/>
+              <Route path='/sm' element={<SatuMare />}/>
 
             </Routes>
       </div>
